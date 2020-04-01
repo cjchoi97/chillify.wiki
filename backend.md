@@ -26,7 +26,7 @@
 
 ### `Artists`
 * `GET /api/artists` - returns all artists
-* `GET /api/artists/:artist_id - return single artist
+* `GET /api/artists/:artist_id` - return single artist
 
 ### `Albums`
 * `GET /api/albums` - return all albums
