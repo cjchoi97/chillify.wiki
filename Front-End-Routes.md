@@ -14,7 +14,7 @@
 * `/playlist/`
   * `createPlaylistForm`
 * `/collection/playlists/`
-  * `playlistIndex`
+  * `playlistsIndex`
 * `/collection/artists/`
   * `artistsIndex`
 * `/collection/tracks/`
