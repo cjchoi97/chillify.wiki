@@ -9,7 +9,15 @@
   * `userShow`
 * `/artist/:artistId`
   * `albumShow`
-* `/playlists/:playlistId`
+* `/playlist/:playlistId`
   * `playlistShow`
-* `/playlists/`
+* `/playlist/`
   * `createPlaylistForm`
+* `/collection/playlists/`
+  * `playlistIndex`
+* `/collection/artists/`
+  * `artistsIndex`
+* `/collection/tracks/`
+  * `tracksIndex`
+* `/collection/albums/`
+  * `albumsIndex`
