@@ -1,1 +1,23 @@
-# TBD
+* `/` 
+* `/login`
+  * `sessionForm`
+* `/signup`
+  * `sessionForm`
+* `/search`
+  * `searchForm`
+* `/user/:userId`
+  * `userShow`
+* `/artist/:artistId`
+  * `albumShow`
+* `/playlist/:playlistId`
+  * `playlistShow`
+* `/playlist/`
+  * `createPlaylistForm`
+* `/collection/playlists/`
+  * `playlistsIndex`
+* `/collection/artists/`
+  * `artistsIndex`
+* `/collection/tracks/`
+  * `tracksIndex`
+* `/collection/albums/`
+  * `albumsIndex`
