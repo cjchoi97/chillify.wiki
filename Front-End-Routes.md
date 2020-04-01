@@ -1,18 +1,15 @@
 * `/` 
-* *
 * `/login`
+  * `sessionForm`
 * `/signup`
+  * `sessionForm`
 * `/search`
-* `/`
-* `/`
-* `/`
-* `/`
-* `/`
-* `/`
-* `/`
-* `/`
-* `/`
-* `/`
-* `/`
-* `/`
-
+  * `searchForm`
+* `/user/:userId`
+  * `userShow`
+* `/artist/:artistId`
+  * `albumShow`
+* `/playlists/:playlistId`
+  * `playlistShow`
+* `/playlists/`
+  * `createPlaylistForm`
