@@ -19,7 +19,6 @@
 |author_id  | integer  | not null, indexed, foreign key|
 |private    | boolean | not null|
 |name       | string  | not null, indexed|
-|description| text    | |
 |created_at |datetime |not null|
 |updated_at |datetime | not null|
 ## Songs
