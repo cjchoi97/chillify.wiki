@@ -22,7 +22,6 @@
         authorId: 10,
         songIds: [...],
         private: true,
-        description: "fuego"
       },
       4: {
         id: 4,
@@ -30,7 +29,6 @@
         authorId: 9,
         songIds: [...],
         private: false,
-        description: "we at church"
       }
     },
     albums: {
@@ -38,19 +36,22 @@
         id: 12,
         title: "Coloring Book",
         artistId: 7,
-        songIds: [...]
+        songIds: [...],
+        year: 2015
       },
       14: {
         id: 14,
         title: "Drive Slow",
         artistId: 1,
-        songIds: [...]
+        songIds: [...],
+        year: 2017
       },
     },
     users: {
       9: {
         id: 9,
         username: "chanu",
+        preferredName: "Chanu",
         likedSongIds: [...],
         likedAlbumIds: [...],
         likedPlaylistsIds: [...],
@@ -59,6 +60,7 @@
       10: {
         id: 10,
         username: "choi",
+        preferredName: "Choi",
         likedSongIds: [...],
         likedAlbumIds: [...],
         likedPlaylistsIds: [...],
@@ -70,13 +72,15 @@
         id: 1,
         name: "Mac Ayres",
         albumIds: [...],
-        songIds: [...]
+        songIds: [...],
+        bio: "singer"
       },
       7: {
         id: 7,
         name: "Chance the Rapper",
         albumIds: [...],
-        songIds: [...]
+        songIds: [...],
+        bio: "rapper"
       },
     }
   },
