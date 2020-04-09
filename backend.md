@@ -6,10 +6,6 @@
 * `GET /api/users` - returns all users
 * `GET /api/users/:user_id` - returns user's page with playlists
 * `POST /api/users` - sign up a user
-* `GET /api/users/albums` - returns all liked albums
-* `GET /api/users/songs` - returns all liked songs
-* `GET /api/users/artists` - returns all liked artists
-* `GET /api/users/playlists` - returns all liked playlists
 
 ### `Session`
 * `POST api/login` - login a user
@@ -17,10 +13,11 @@
 
 ### `Songs`
 * `GET /api/songs` - returns all songs
-* `GET /api/songs/:id` - returns a single song
 
 ### `Playlists`
+* `GET /api/playlists/` - returns all playlists
 * `GET /api/playlists/:playlist_id` - returns playlist show page
+* `PATCH /api/playlists/:playlist_id` - update a playlist
 * `POST /api/playlists` - create a new playlist
 * `DELETE /api/playlists/:playlist_id` - delete playlist
 
