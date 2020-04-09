@@ -25,7 +25,6 @@
 |column name|data type|details|
 |-----------|---------|-------|
 |id         | integer | not null, primary key|
-|artist_id  | integer | not null, foreign key|
 |album_id   | integer | not null, foreign key|
 |title      | string  | not null, indexed|
 |created_at |datetime |not null|
@@ -35,6 +34,7 @@
 |-----------|---------|-------|
 |id         | integer | not null, primary key|
 |name       | string  | not null, indexed|
+|bio        | text    ||
 |created_at |datetime |not null|
 |updated_at |datetime | not null|
 ## Albums
@@ -43,6 +43,7 @@
 |id         |  integer| not null, primary key|
 |title      | string  | not null, indexed|
 |artist_id  | integer | not null, foreign key, indexed|
+|year  | integer | not null|
 |created_at |datetime |not null|
 |updated_at |datetime | not null|
 ## Playlistsongs
